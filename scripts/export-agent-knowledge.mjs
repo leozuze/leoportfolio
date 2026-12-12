@@ -56,6 +56,12 @@ const PROJECT_EXTRAS = {
     stack: ["React", "Vite", "JavaScript"],
   },
   "Ritz Marketing": { github: null, aliases: ["Ritz"], stack: [] },
+  // Private repository, so no repo name is given to the bot.
+  "The Sphere Agency": {
+    github: null,
+    aliases: ["Sphere Agency", "Sphere"],
+    stack: ["React", "TypeScript", "Vite", "React Router", "Tailwind CSS", "Motion"],
+  },
   "Nexus Lending": {
     github: "Nexus-Lending",
     aliases: ["Nexus"],

@@ -4,6 +4,7 @@ import jamcoImg from "../assets/images/projects/jamco.jpeg";
 import talithaImg from "../assets/images/projects/talitha.jpg";
 import ritzImg from "../assets/images/projects/ritzImg.png";
 import nexusImg from "../assets/images/projects/nexusImg.png";
+import sphereImg from "../assets/images/projects/sphereImg.png";
 
 // Only live, public projects belong here. `url` is always the live site.
 // `category` drives filter chips + section grouping ("Web Apps" / "Websites").
@@ -69,6 +70,18 @@ export const projects = [
     url: "https://ritzmarketing.vercel.app/",
     rotate: "-rotate-2",
     featured: false,
+  },
+  {
+    title: "The Sphere Agency",
+    category: "Websites",
+    subCategory: "Marketing Agency",
+    tagline: "Website for a marketing and talent management agency",
+    description:
+      "A website for an agency that markets businesses, manages creative talent and sells advertising space. Visitors pick the business or creative path, a built-in chat assistant answers common questions, and enquiries go straight to WhatsApp or email.",
+    image: sphereImg,
+    url: "https://sphereagency.vercel.app/",
+    rotate: "-rotate-2",
+    featured: true,
   },
   {
     title: "Nexus Lending",
